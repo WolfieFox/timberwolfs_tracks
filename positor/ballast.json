@@ -1,8 +1,9 @@
 {
     "files": [
         "ballast_x.vox",
-		    "ballast_junction.vox",
-		    "ballast_straight.vox"
+        "ballast_junction.vox",
+        "ballast_straight.vox",
+        "ballast_full.vox"
     ],
     "operations": [
         {

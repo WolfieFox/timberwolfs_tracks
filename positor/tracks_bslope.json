@@ -1,10 +1,20 @@
 {
     "files": [
+        "../intermediate/rail_full_2.vox",
+        "../intermediate/tdrl_full_2.vox",
+        "../intermediate/f_rl_full_2.vox",
+        "../intermediate/ptwy_full_2.vox",
+        "../intermediate/ngrl_full_2.vox",
         "../intermediate/rail_ballasted_2.vox",
         "../intermediate/tdrl_ballasted_2.vox",
         "../intermediate/f_rl_ballasted_2.vox",
         "../intermediate/ptwy_ballasted_2.vox",
         "../intermediate/ngrl_ballasted_2.vox",
+        "../intermediate/rail_clear_2.vox",
+        "../intermediate/tdrl_clear_2.vox",
+        "../intermediate/f_rl_clear_2.vox",
+        "../intermediate/ptwy_clear_2.vox",
+        "../intermediate/ngrl_clear_2.vox",
         "../voxels/fence_wooden.vox",
         "../voxels/fence_early.vox",
         "../voxels/fence_railings.vox",
@@ -16,7 +26,7 @@
         "../voxels/catenary_wide_2.vox"
     ],
     "operations": [
-		{  
+		{
 		  "name": "_slope_hill_4f",
           "type": "stairstep",
 		  "x_steps": 5.625,

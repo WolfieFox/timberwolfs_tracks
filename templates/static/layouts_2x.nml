@@ -42,11 +42,19 @@ template tmpl_diagonal_y_2x(y) {
 
 // Ballast underlays
 template tmpl_crossing_underlays_2x() {
-    ground_tile_2x(72, 387, 0, 0)
-    ground_tile_2x(216, 387, 0, 0)
-    ground_tile_2x(0, 387, 0, 0)
-    ground_tile_2x(144, 387, 0, 0)
-    ground_tile_2x(0, 430, 0, 0)
+    ground_tile_2x(72, 774, 0, 0)
+    ground_tile_2x(216, 774, 0, 0)
+    ground_tile_2x(0, 774, 0, 0)
+    ground_tile_2x(144, 774, 0, 0)
+    ground_tile_2x(0, 817, 0, 0)
+}
+
+template tmpl_crossing_underlays_full_2x() {
+    ground_tile_2x(0, 731, 0, 0)
+    ground_tile_2x(0, 731, 0, 0)
+    ground_tile_2x(0, 731, 0, 0)
+    ground_tile_2x(0, 731, 0, 0)
+    ground_tile_2x(0, 731, 0, 0)
 }
 
 template tmpl_underlay_railtypes_2x() {
@@ -55,16 +63,27 @@ template tmpl_underlay_railtypes_2x() {
     tmpl_slope_y_2x(172)
 
     // X-crossing
-    ground_tile_2x(0, 258, 0, 0)
+    ground_tile_2x(0, 344, 0, 0)
 
     tmpl_crossing_underlays_2x()
+}
+
+template tmpl_underlay_full_railtypes_2x() {
+    tmpl_straight_y_2x(430)
+    tmpl_diagonal_y_2x(473)
+    tmpl_slope_y_2x(602)
+
+    // X-crossing
+    ground_tile_2x(0, 387, 0, 0)
+
+    tmpl_crossing_underlays_full_2x()
 }
 
 // Tracks without ballast
 template tmpl_overlay_railtypes_2x() {
     tmpl_straight_y_2x(215)
-    tmpl_diagonal_y_2x(301)
-    tmpl_slope_y_2x(172) // only used to show track reservations
+    tmpl_diagonal_y_2x(645)
+    tmpl_slope_y_2x(258) // only used to show track reservations
 }
 
 // Bridges

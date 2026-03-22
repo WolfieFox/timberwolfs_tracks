@@ -1,22 +1,51 @@
 {{if not .catenary}}
+
+switch (FEAT_RAILTYPES, SELF, {{.id}}_underlays, param_{{.id}}_full_ballast) {
+    1:
+        return {{.id}}_underlays_full;
+    default:
+        return {{.id}}_underlays_default;
+}
+
 // Spritesets
-spriteset({{.id}}_underlays, "sheets_1x/{{.id}}_8bpp.png") {
+spriteset({{.id}}_underlays_default, "sheets_1x/{{.id}}_8bpp.png") {
     tmpl_underlay_railtypes_1x()
 }
 
 {{ if eq .globals.track_bpp "32" }}
-alternative_sprites({{.id}}_underlays, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP,  "sheets_1x/{{.id}}_32bpp.png",  "sheets_1x/{{.id}}_mask.png") {
+alternative_sprites({{.id}}_underlays_default, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP,  "sheets_1x/{{.id}}_32bpp.png",  "sheets_1x/{{.id}}_mask.png") {
    tmpl_underlay_railtypes_1x()
 }
 {{end}}
 
-alternative_sprites({{.id}}_underlays, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/{{.id}}_8bpp.png") {
+alternative_sprites({{.id}}_underlays_default, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/{{.id}}_8bpp.png") {
     tmpl_underlay_railtypes_2x()
 }
  
 {{ if eq .globals.track_bpp "32" }}
-alternative_sprites({{.id}}_underlays, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/{{.id}}_32bpp.png",  "sheets_2x/{{.id}}_mask.png") {
+alternative_sprites({{.id}}_underlays_default, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/{{.id}}_32bpp.png",  "sheets_2x/{{.id}}_mask.png") {
     tmpl_underlay_railtypes_2x()
+}
+{{end}}
+
+// Spritesets
+spriteset({{.id}}_underlays_full, "sheets_1x/{{.id}}_8bpp.png") {
+    tmpl_underlay_full_railtypes_1x()
+}
+
+{{ if eq .globals.track_bpp "32" }}
+alternative_sprites({{.id}}_underlays_full, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP,  "sheets_1x/{{.id}}_32bpp.png",  "sheets_1x/{{.id}}_mask.png") {
+   tmpl_underlay_full_railtypes_1x()
+}
+{{end}}
+
+alternative_sprites({{.id}}_underlays_full, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/{{.id}}_8bpp.png") {
+    tmpl_underlay_full_railtypes_2x()
+}
+
+{{ if eq .globals.track_bpp "32" }}
+alternative_sprites({{.id}}_underlays_full, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/{{.id}}_32bpp.png",  "sheets_2x/{{.id}}_mask.png") {
+    tmpl_underlay_full_railtypes_2x()
 }
 {{end}}
  

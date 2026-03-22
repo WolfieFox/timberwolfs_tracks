@@ -21,6 +21,14 @@
 		  "truncate": true,
 		  "n": 0,
           "file": "../intermediate/ballast_x.vox"
+        },
+        {
+          "name": "_full_1",
+          "type": "repeat",
+          "ignore_mask": true,
+          "truncate": true,
+          "n": 0,
+          "file": "../intermediate/ballast_full.vox"
         }
     ]
 }      

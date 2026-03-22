@@ -17,6 +17,14 @@
 		{
 		  "name": "_clear_2",
 		  "type": "produce_empty"
-		}
+		},
+        {
+          "name": "_full_2",
+          "type": "repeat",
+          "ignore_mask": true,
+          "truncate": true,
+          "n": 0,
+          "file": "../intermediate/ballast_full.vox"
+        }
     ]
 }      

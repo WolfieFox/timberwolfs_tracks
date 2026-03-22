@@ -7,7 +7,43 @@
         "min_compat_version": 632,
         "filename": "timberwolfs_tracks.nml",
         "language": "english", 
-        "parameters": []
+        "parameters": [
+            {
+                "id": "rail_full_ballast",
+                "name": "Railway - Full-Tile Ballast",
+                "desc": "If set, draw the whole tile under this tracktype as ballast. If not set, only draw ballast under the rails and sleepers.",
+                "type": "bool",
+                "default_value": 0
+            },
+            {
+                "id": "tdrl_full_ballast",
+                "name": "750V DC 3rd rail - Full-Tile Ballast",
+                "desc": "If set, draw the whole tile under this tracktype as ballast. If not set, only draw ballast under the rails and sleepers.",
+                "type": "bool",
+                "default_value": 0
+            },
+            {
+                "id": "f_rl_full_ballast",
+                "name": "630V DC 4th rail - Full-Tile Ballast",
+                "desc": "If set, draw the whole tile under this tracktype as ballast. If not set, only draw ballast under the rails and sleepers.",
+                "type": "bool",
+                "default_value": 0
+            },
+            {
+                "id": "ptwy_full_ballast",
+                "name": "Plateway - Full-Tile Ballast",
+                "desc": "If set, draw the whole tile under this tracktype as ballast. If not set, only draw ballast under the rails and sleepers.",
+                "type": "bool",
+                "default_value": 0
+            },
+            {
+                "id": "ngrl_full_ballast",
+                "name": "Narrow gauge railway - Full-Tile Ballast",
+                "desc": "If set, draw the whole tile under this tracktype as ballast. If not set, only draw ballast under the rails and sleepers.",
+                "type": "bool",
+                "default_value": 0
+            }
+        ]
     },
     "static_templates": [
         {

@@ -1,13 +1,18 @@
 {
     "files": [
+        "rail_full_2_ndiag_rev.vox",
         "rail_ballasted_2_ndiag_rev.vox",
         "rail_ndiag_rev.vox",
+        "tdrl_full_2_ndiag_rev.vox",
         "tdrl_ballasted_2_ndiag_rev.vox",
         "tdrl_ndiag_rev.vox",
+        "f_rl_full_2_ndiag_rev.vox",
         "f_rl_ballasted_2_ndiag_rev.vox",
         "f_rl_ndiag_rev.vox",
+        "ptwy_full_2_ndiag_rev.vox",
         "ptwy_ballasted_2_ndiag_rev.vox",
         "ptwy_ndiag_rev.vox",
+        "ngrl_full_2_ndiag_rev.vox",
         "ngrl_ballasted_2_ndiag_rev.vox",
         "ngrl_ndiag_rev.vox"
     ],
