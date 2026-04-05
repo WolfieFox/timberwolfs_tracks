@@ -1,0 +1,162 @@
+switch (FEAT_SIGNALS, SELF, switch_2a_path_sub_red, signal_restriction_info & bitmask(SIGNAL_RESTRICTION_INFO_RESTRICTED)) {
+    0: spriteset_2a_colour_path_red;
+    spriteset_2a_colour_path_sub_red;
+}
+
+switch (FEAT_SIGNALS, SELF, switch_2a_path_sub_green, signal_restriction_info & bitmask(SIGNAL_RESTRICTION_INFO_RESTRICTED)) {
+    0: spriteset_2a_colour_path_green;
+    spriteset_2a_colour_path_sub_green;
+}
+
+switch (FEAT_SIGNALS, SELF, switch_2a_signals, extra_callback_info2 & 0x00FFFFFF) {
+    // Colour signals
+    // Type     Era       Aspect
+    (0 << 16) | (0 << 8) | 0 : spriteset_2a_colour_block_red;
+    (0 << 16) | (0 << 8) | 1 : spriteset_2a_colour_block_green;
+    (0 << 16) | (0 << 8) | 2 : spriteset_2a_colour_block_green;
+    (0 << 16) | (0 << 8) | 3 : spriteset_2a_colour_block_green;
+    (4 << 16) | (0 << 8) | 0 : switch_2a_path_sub_red;
+    (4 << 16) | (0 << 8) | 1 : switch_2a_path_sub_green;
+    (4 << 16) | (0 << 8) | 2 : switch_2a_path_sub_green;
+    (4 << 16) | (0 << 8) | 3 : switch_2a_path_sub_green;
+    (4 << 16) | (0 << 8) | 0xFF : spriteset_2a_colour_path_sub_shunt;
+    (5 << 16) | (0 << 8) | 0 : spriteset_2a_colour_one_way_path_red;
+    (5 << 16) | (0 << 8) | 1 : spriteset_2a_colour_one_way_path_green;
+    (5 << 16) | (0 << 8) | 2 : spriteset_2a_colour_one_way_path_green;
+    (5 << 16) | (0 << 8) | 3 : spriteset_2a_colour_one_way_path_green;
+    (7 << 16) | (0 << 8) | 0 : spriteset_colour_no_entry;
+
+    // Semaphore signals
+    (0 << 16) | (1 << 8) | 0 : spriteset_semaphore_block_red;
+    (0 << 16) | (1 << 8) | 1 : spriteset_semaphore_block_green;
+    (4 << 16) | (1 << 8) | 0 : spriteset_semaphore_path_red;
+    (4 << 16) | (1 << 8) | 1 : spriteset_semaphore_path_green;
+    (4 << 16) | (1 << 8) | 2 : spriteset_semaphore_path_green;
+    (4 << 16) | (1 << 8) | 3 : spriteset_semaphore_path_green;
+    (5 << 16) | (1 << 8) | 0 : spriteset_semaphore_one_way_path_red;
+    (5 << 16) | (1 << 8) | 1 : spriteset_semaphore_one_way_path_green;
+    (7 << 16) | (1 << 8) | 0 : spriteset_semaphore_no_entry;
+
+    CB_FAILED;
+}
+
+switch (FEAT_SIGNALS, SELF, switch_3a_signals, extra_callback_info2 & 0x00FFFFFF) {
+    // Colour signals
+    // Type     Era       Aspect
+    (0 << 16) | (0 << 8) | 0 : spriteset_colour_block_red;
+    (0 << 16) | (0 << 8) | 1 : spriteset_colour_block_green;
+    (0 << 16) | (0 << 8) | 2 : spriteset_colour_block_single_yellow;
+    (4 << 16) | (0 << 8) | 0 : spriteset_colour_path_red;
+    (4 << 16) | (0 << 8) | 1 : spriteset_colour_path_green;
+    (4 << 16) | (0 << 8) | 2 : spriteset_colour_path_single_yellow;
+    (5 << 16) | (0 << 8) | 0 : spriteset_colour_one_way_path_red;
+    (5 << 16) | (0 << 8) | 1 : spriteset_colour_one_way_path_green;
+    (5 << 16) | (0 << 8) | 2 : spriteset_colour_one_way_path_single_yellow;
+    (7 << 16) | (0 << 8) | 0 : spriteset_colour_no_entry;
+
+    // Semaphore signals
+    (0 << 16) | (1 << 8) | 0 : spriteset_semaphore_block_red;
+    (0 << 16) | (1 << 8) | 1 : spriteset_semaphore_block_green;
+    (0 << 16) | (1 << 8) | 2 : spriteset_semaphore_block_single_yellow;
+    (4 << 16) | (1 << 8) | 0 : spriteset_semaphore_path_red;
+    (4 << 16) | (1 << 8) | 1 : spriteset_semaphore_path_green;
+    (4 << 16) | (1 << 8) | 2 : spriteset_semaphore_path_single_yellow;
+    (5 << 16) | (1 << 8) | 0 : spriteset_semaphore_one_way_path_red;
+    (5 << 16) | (1 << 8) | 1 : spriteset_semaphore_one_way_path_green;
+    (5 << 16) | (1 << 8) | 2 : spriteset_semaphore_one_way_path_single_yellow;
+    (7 << 16) | (1 << 8) | 0 : spriteset_semaphore_no_entry;
+
+    CB_FAILED;
+}
+
+
+switch (FEAT_SIGNALS, SELF, switch_shunt_signals, extra_callback_info2 & 0x00FFFFFF) {
+    // Colour signals
+    // Type     Era       Aspect
+    (4 << 16) | (0 << 8) | 0 : spriteset_shunt_path_red;
+    (4 << 16) | (0 << 8) | 1 : spriteset_shunt_path_green;
+    (4 << 16) | (0 << 8) | 2 : spriteset_shunt_path_green;
+    (4 << 16) | (0 << 8) | 3 : spriteset_shunt_path_green;
+    (7 << 16) | (0 << 8) | 0 : spriteset_colour_no_entry;
+
+    // Semaphore signals
+    (4 << 16) | (1 << 8) | 0 : spriteset_shunt_semaphore_path_red;
+    (4 << 16) | (1 << 8) | 1 : spriteset_shunt_semaphore_path_green;
+    (4 << 16) | (1 << 8) | 2 : spriteset_shunt_semaphore_path_green;
+    (4 << 16) | (1 << 8) | 3 : spriteset_shunt_semaphore_path_green;
+    (7 << 16) | (1 << 8) | 0 : spriteset_semaphore_no_entry;
+
+    CB_FAILED;
+}
+
+switch (FEAT_SIGNALS, SELF, switch_extra_signals, signal_style) {
+    1: switch_2a_signals;
+    2: switch_3a_signals;
+    3: switch_shunt_signals;
+    //4: switch_combined_signals;
+    //5: switch_distant_signals;
+    //6: switch_banner_repeater;
+
+    CB_FAILED;
+}
+
+if (extended_feature_test("action0_signals_style")) {
+    item (FEAT_SIGNALS, custom_signals, 0) {
+        property {
+            extra_aspects: 2;
+
+            define_style: 1;
+            style_name: string(STR_STYLE_2A);
+            style_electric_enabled: bitmask(SIGNAL_TYPE_NORMAL, SIGNAL_TYPE_PBS, SIGNAL_TYPE_PBS_ONEWAY, SIGNAL_TYPE_NO_ENTRY);
+            style_semaphore_enabled: bitmask(SIGNAL_TYPE_NORMAL, SIGNAL_TYPE_PBS, SIGNAL_TYPE_PBS_ONEWAY, SIGNAL_TYPE_NO_ENTRY);
+            style_no_aspect_increase: 1;
+            style_lookahead_extra_aspects: 0; // No yellow aspect.
+            style_combined_normal_shunt: 1;
+
+            define_style: 2;
+            style_name: string(STR_STYLE_3A);
+            style_electric_enabled: bitmask(SIGNAL_TYPE_NORMAL, SIGNAL_TYPE_PBS, SIGNAL_TYPE_PBS_ONEWAY, SIGNAL_TYPE_NO_ENTRY);
+            style_semaphore_enabled: bitmask(SIGNAL_TYPE_NORMAL, SIGNAL_TYPE_PBS, SIGNAL_TYPE_PBS_ONEWAY, SIGNAL_TYPE_NO_ENTRY);
+            style_lookahead_extra_aspects: 1; // Gives us a single yellow.
+
+            define_style: 3;
+            style_name: string(STR_STYLE_SHUNT);
+            style_electric_enabled: bitmask(SIGNAL_TYPE_PBS);
+            style_semaphore_enabled: bitmask(SIGNAL_TYPE_PBS);
+            style_no_aspect_increase: 1;
+            style_always_reserve_through: 1;
+            style_lookahead_single_signal_only: 1;
+            style_opposite_side: 1; // The shunt signals are kind of tiny, so we don't want to hide them behind the fence.
+            // That makes sense if people build their networks left-hand-drive (prototypical!)
+
+            define_style: 4;
+            style_name: string(STR_STYLE_COMBINED);
+            style_combined_normal_shunt: 1;
+            style_electric_enabled: 0x10|0x20; //Two-Way PBS and One-Way PBS;
+            style_semaphore_enabled: 0x10|0x20;
+            style_realistic_braking_only: 1;
+
+            define_style: 5;
+            style_name: string(STR_STYLE_DISTANT);
+            style_no_aspect_increase: 1;
+            style_always_reserve_through: 1;
+            style_lookahead_extra_aspects: 1;
+            style_electric_enabled: 0x10|0x20; //Two-Way PBS and One-Way PBS
+            style_semaphore_enabled: 0x10|0x20;
+            style_realistic_braking_only: 1;
+
+            define_style: 6;
+            style_name: string(STR_STYLE_BANNER);
+            style_no_aspect_increase: 1;
+            style_always_reserve_through: 1;
+            style_lookahead_extra_aspects: 1;
+            style_electric_enabled: 0x10|0x20; //Two-Way PBS and One-Way PBS
+            style_semaphore_enabled: 0x10|0x20;
+            style_realistic_braking_only: 1;
+        }
+
+        graphics {
+            switch_extra_signals;
+        }
+    }
+}

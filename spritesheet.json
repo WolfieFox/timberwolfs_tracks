@@ -22,7 +22,10 @@
         "depot_ng_1890",
         "semaphore",
         "colour",
-        "lu"
+        "lu",
+        "shunt",
+        "2a",
+        "3a"
     ],
 	"suffixes": [
 		"32bpp",

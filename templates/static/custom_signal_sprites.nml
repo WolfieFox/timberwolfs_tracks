@@ -1,0 +1,210 @@
+spriteset(spriteset_2a_colour_block_green, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(0*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_block_green, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(0*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_block_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(0*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_block_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(0*40, 2)
+}
+
+spriteset(spriteset_2a_colour_one_way_path_green, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(1*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_one_way_path_green, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(1*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_one_way_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(1*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_one_way_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(1*40, 2)
+}
+
+spriteset(spriteset_2a_colour_one_way_path_red, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(2*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_one_way_path_red, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(2*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_one_way_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(2*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_one_way_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(2*40, 2)
+}
+
+spriteset(spriteset_2a_colour_block_red, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(3*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_block_red, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(3*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_block_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(3*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_block_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(3*40, 2)
+}
+
+spriteset(spriteset_2a_colour_path_green, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(4*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_green, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(4*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(4*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(4*40, 2)
+}
+
+spriteset(spriteset_2a_colour_path_red, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(5*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_red, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(5*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(5*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(5*40, 2)
+}
+
+
+spriteset(spriteset_2a_colour_path_sub_green, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(6*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_green, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(6*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(6*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(6*40, 2)
+}
+
+spriteset(spriteset_2a_colour_path_sub_red, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(7*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_red, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(7*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(7*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(7*40, 2)
+}
+
+spriteset(spriteset_2a_colour_path_sub_shunt, "sheets_1x/2a_8bpp.png") {
+    tmpl_signals(8*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_shunt, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/2a_32bpp.png", "sheets_1x/2a_mask.png") {
+     tmpl_signals(8*40, 1)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_shunt, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/2a_8bpp.png") {
+     tmpl_signals(8*40, 2)
+}
+
+alternative_sprites(spriteset_2a_colour_path_sub_shunt, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/2a_32bpp.png", "sheets_2x/2a_mask.png") {
+     tmpl_signals(8*40, 2)
+}
+
+
+spriteset(spriteset_shunt_path_green, "sheets_1x/shunt_8bpp.png") {
+    tmpl_signals(0*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_path_green, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/shunt_32bpp.png", "sheets_1x/shunt_mask.png") {
+     tmpl_signals(0*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/shunt_8bpp.png") {
+     tmpl_signals(0*40, 2)
+}
+
+alternative_sprites(spriteset_shunt_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/shunt_32bpp.png", "sheets_2x/shunt_mask.png") {
+     tmpl_signals(0*40, 2)
+}
+
+spriteset(spriteset_shunt_path_red, "sheets_1x/shunt_8bpp.png") {
+    tmpl_signals(1*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_path_red, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/shunt_32bpp.png", "sheets_1x/shunt_mask.png") {
+     tmpl_signals(1*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/shunt_8bpp.png") {
+     tmpl_signals(1*40, 2)
+}
+
+alternative_sprites(spriteset_shunt_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/shunt_32bpp.png", "sheets_2x/shunt_mask.png") {
+     tmpl_signals(1*40, 2)
+}
+
+spriteset(spriteset_shunt_semaphore_path_green, "sheets_1x/shunt_8bpp.png") {
+    tmpl_signals(2*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_semaphore_path_green, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/shunt_32bpp.png", "sheets_1x/shunt_mask.png") {
+     tmpl_signals(2*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_semaphore_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/shunt_8bpp.png") {
+     tmpl_signals(2*40, 2)
+}
+
+alternative_sprites(spriteset_shunt_semaphore_path_green, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/shunt_32bpp.png", "sheets_2x/shunt_mask.png") {
+     tmpl_signals(2*40, 2)
+}
+
+spriteset(spriteset_shunt_semaphore_path_red, "sheets_1x/shunt_8bpp.png") {
+    tmpl_signals(3*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_semaphore_path_red, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/shunt_32bpp.png", "sheets_1x/shunt_mask.png") {
+     tmpl_signals(3*40, 1)
+}
+
+alternative_sprites(spriteset_shunt_semaphore_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/shunt_8bpp.png") {
+     tmpl_signals(3*40, 2)
+}
+
+alternative_sprites(spriteset_shunt_semaphore_path_red, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/shunt_32bpp.png", "sheets_2x/shunt_mask.png") {
+     tmpl_signals(3*40, 2)
+}
+

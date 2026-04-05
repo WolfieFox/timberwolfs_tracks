@@ -24,6 +24,12 @@
         },
         {
             "template":  "templates/static/crossing_layouts.nml"
+        },
+        {
+            "template":  "templates/static/custom_signal_sprites.nml"
+        },
+        {
+            "template":  "templates/static/custom_signals.nml"
         }
     ],
     "sprites": {
@@ -50,6 +56,12 @@
         "STR_MENU_ELRL": "25kV AC overhead electrified railway construction",
         "STR_TOOLBAR_ELRL": "25kV AC Overhead Electrified Railway Construction",
         "STR_MENU_SAAY": "Dual Power Metro (25kV AC/630V DC) electrified railway construction",
-        "STR_TOOLBAR_SAAY": "Dual Power Metro (25kV AC/630V DC) Electrified Railway Construction"
+        "STR_TOOLBAR_SAAY": "Dual Power Metro (25kV AC/630V DC) Electrified Railway Construction",
+        "STR_STYLE_2A": "2 Aspect",
+        "STR_STYLE_3A": "3 Aspect",
+        "STR_STYLE_SHUNT": "Shunt Signals",
+        "STR_STYLE_COMBINED": "Combined Shunt Signals",
+        "STR_STYLE_DISTANT": "Distant Signals",
+        "STR_STYLE_BANNER": "Banner Repeaters"
     }
 }
