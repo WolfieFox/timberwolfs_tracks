@@ -1,0 +1,26 @@
+{{define "signal_gfx"}}
+    // {{.signaltype}} Check {{.idx}}
+    spriteset(spriteset_{{.signaltype}}, "sheets_1x/{{.sheet}}_8bpp.png") {
+        tmpl_signals({{.idx}}*40, 1)
+    }
+
+    alternative_sprites(spriteset_{{.signaltype}}, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP, "sheets_1x/{{.sheet}}_32bpp.png", "sheets_1x/{{.sheet}}_mask.png") {
+        tmpl_signals({{.idx}}*40, 1)
+    }
+
+    alternative_sprites(spriteset_{{.signaltype}}, ZOOM_LEVEL_IN_2X, BIT_DEPTH_8BPP,  "sheets_2x/{{.sheet}}_8bpp.png") {
+        tmpl_signals({{.idx}}*40, 2)
+    }
+
+    alternative_sprites(spriteset_{{.signaltype}}, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "sheets_2x/{{.sheet}}_32bpp.png", "sheets_2x/{{.sheet}}_mask.png") {
+        tmpl_signals({{.idx}}*40, 2)
+    }
+
+    alternative_sprites(spriteset_{{.signaltype}}, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP,  "sheets_4x/{{.sheet}}_8bpp.png") {
+        tmpl_signals({{.idx}}*40, 4)
+    }
+
+    alternative_sprites(spriteset_{{.signaltype}}, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP,  "sheets_4x/{{.sheet}}_32bpp.png", "sheets_4x/{{.sheet}}_mask.png") {
+        tmpl_signals({{.idx}}*40, 4)
+    }
+{{end}}

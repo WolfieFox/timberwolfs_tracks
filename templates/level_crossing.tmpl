@@ -18,6 +18,14 @@ alternative_sprites({{.id}}_closed, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP,  "sheets
      tmpl_level_crossing_railtypes_closed(2)
  }
 
+alternative_sprites({{.id}}_closed, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP,  "sheets_4x/{{.id}}_8bpp.png") {
+    tmpl_level_crossing_railtypes_closed(4)
+}
+
+alternative_sprites({{.id}}_closed, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP,  "sheets_4x/{{.id}}_32bpp.png", "sheets_4x/{{.id}}_mask.png") {
+    tmpl_level_crossing_railtypes_closed(4)
+}
+
 spriteset({{.id}}_open, "sheets_1x/{{.id}}_8bpp.png") {
     tmpl_level_crossing_railtypes_open(1)
 }

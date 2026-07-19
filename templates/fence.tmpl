@@ -18,3 +18,13 @@ alternative_sprites({{.id}}_spriteset, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "shee
     tmpl_fences(0, 2)
 }
 {{end}}
+
+alternative_sprites({{.id}}_spriteset, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP,  "sheets_4x/{{.id}}_8bpp.png") {
+    tmpl_fences(0, 4)
+}
+
+{{ if eq .globals.bpp "32" }}
+alternative_sprites({{.id}}_spriteset, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP,  "sheets_4x/{{.id}}_32bpp.png", "sheets_4x/{{.id}}_mask.png") {
+    tmpl_fences(0, 4)
+}
+{{end}}

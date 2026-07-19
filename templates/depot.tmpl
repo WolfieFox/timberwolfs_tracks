@@ -19,3 +19,13 @@ alternative_sprites(spriteset_{{.id}}, ZOOM_LEVEL_IN_2X, BIT_DEPTH_32BPP,  "shee
 }
 {{end}}
 
+alternative_sprites(spriteset_{{.id}}, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP,  "sheets_4x/{{.id}}_8bpp.png") {
+    tmpl_depot(4)
+}
+
+{{ if eq .globals.bpp "32" }}
+    alternative_sprites(spriteset_{{.id}}, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP,  "sheets_4x/{{.id}}_32bpp.png", "sheets_4x/{{.id}}_mask.png") {
+        tmpl_depot(4)
+    }
+{{end}}
+

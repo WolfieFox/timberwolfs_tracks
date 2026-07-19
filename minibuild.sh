@@ -1,9 +1,11 @@
 #!/bin/bash
 
 # Assemble the output using Roadie
+echo "Compiling Set..."
 ../roadie/roadie.exe set.json
 
-# NML
+# NML (note: requires JGR's fork)
+echo "Invoking NMLC..."
 ../jgr-nml/nmlc.exe -c timberwolfs_tracks.nml
 
 echo "Building TAR"

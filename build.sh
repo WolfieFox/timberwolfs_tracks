@@ -106,13 +106,13 @@ mv intermediate/4/*rev*.vox intermediate/4/rev
 function render {
 
     for i in `ls $2`; do
-        fn=`echo 2x/${i}_32bpp.png | sed -e s/.vox//`
+        fn=`echo 4x/${i}_32bpp.png | sed -e s/.vox//`
 
         if [ -e $fn ]; then 
             echo "$i [cached]"
         else
             echo "$i"
-	        ../gorender/renderobject.exe $1 -i $2/$i -o $i -s 1,2 -u -m files/manifest_$3.json
+	        ../gorender/renderobject.exe $1 -i $2/$i -o $i -s 1,2,4 -u -m files/manifest_$3.json
         fi
     done
 
@@ -160,39 +160,45 @@ done
 
 
 # Catenary
-../gorender/renderobject.exe $1 -i voxels/catenary_narrow.vox -o catenary_narrow -s 1,2 -u -m files/manifest_catenary_4.json
-../gorender/renderobject.exe $1 -i intermediate/catenary_narrow_hill.vox -o catenary_narrow_hill -s 1,2 -u -m files/manifest_catenary_hill.json
+../gorender/renderobject.exe $1 -i voxels/catenary_narrow.vox -o catenary_narrow -s 1,2,4 -u -m files/manifest_catenary_4.json
+../gorender/renderobject.exe $1 -i intermediate/catenary_narrow_hill.vox -o catenary_narrow_hill -s 1,2,4 -u -m files/manifest_catenary_hill.json
 
-../gorender/renderobject.exe $1 -i voxels/catenary_wide_1.vox -o catenary_wide_1 -s 1,2 -u -m files/manifest_catenary_4.json
-../gorender/renderobject.exe $1 -i intermediate/catenary_wide_1_hill.vox -o catenary_wide_1_hill -s 1,2 -u -m files/manifest_catenary_hill.json
-../gorender/renderobject.exe $1 -i voxels/catenary_wide_2.vox -o catenary_wide_2 -s 1,2 -u -m files/manifest_catenary_4.json
-../gorender/renderobject.exe $1 -i intermediate/catenary_wide_2_hill.vox -o catenary_wide_2_hill -s 1,2 -u -m files/manifest_catenary_hill.json
+../gorender/renderobject.exe $1 -i voxels/catenary_wide_1.vox -o catenary_wide_1 -s 1,2,4 -u -m files/manifest_catenary_4.json
+../gorender/renderobject.exe $1 -i intermediate/catenary_wide_1_hill.vox -o catenary_wide_1_hill -s 1,2,4 -u -m files/manifest_catenary_hill.json
+../gorender/renderobject.exe $1 -i voxels/catenary_wide_2.vox -o catenary_wide_2 -s 1,2,4 -u -m files/manifest_catenary_4.json
+../gorender/renderobject.exe $1 -i intermediate/catenary_wide_2_hill.vox -o catenary_wide_2_hill -s 1,2,4 -u -m files/manifest_catenary_hill.json
 
-../gorender/renderobject.exe $1 -i voxels/catenary_tunnel.vox -o catenary_x_tunnel -s 1,2 -u -m files/manifest_catenary_tunnel.json
+../gorender/renderobject.exe $1 -i voxels/catenary_tunnel.vox -o catenary_x_tunnel -s 1,2,4 -u -m files/manifest_catenary_tunnel.json
 
 # Catenary pylon
-../gorender/renderobject.exe $1 -i voxels/pylon.vox -o pylon -s 1,2 -u -m files/manifest_pylon.json
+../gorender/renderobject.exe $1 -i voxels/pylon.vox -o pylon -s 1,2,4 -u -m files/manifest_pylon.json
 
 # Sprite Overrides for 2x
 #cp override_sprites/2x/* 2x/
 
 mkdir -p sheets_1x
 mkdir -p sheets_2x
+mkdir -p sheets_4x
 
 ../splatter/splatter.exe -i 1x -o sheets_1x -d spritesheet_masked.json -m 4 -k files/mask_1x.png
 ../splatter/splatter.exe -i 2x -o sheets_2x -d spritesheet_masked.json -m 8 -k files/mask_2x.png
+../splatter/splatter.exe -i 4x -o sheets_4x -d spritesheet_masked.json -m 16 -k files/mask_4x.png
 
 ../splatter/splatter.exe -i 1x -o sheets_1x -d spritesheet_lc.json -m 4 -k files/lc_mask_1x.png
 ../splatter/splatter.exe -i 2x -o sheets_2x -d spritesheet_lc.json -m 8 -k files/lc_mask_2x.png
+../splatter/splatter.exe -i 4x -o sheets_4x -d spritesheet_lc.json -m 16 -k files/lc_mask_4x.png
 
 
 ../splatter/splatter.exe -i 1x -o sheets_1x -d spritesheet.json -m 4
 ../splatter/splatter.exe -i 2x -o sheets_2x -d spritesheet.json -m 8
+../splatter/splatter.exe -i 4x -o sheets_4x -d spritesheet.json -m 16
 
 # Assemble the output using Roadie
+echo "Compiling Set..."
 ../roadie/roadie.exe set.json
 
 # NML (note: requires JGR's fork)
+echo "Invoking NMLC..."
 ../jgr-nml/nmlc.exe -c timberwolfs_tracks.nml
 
 echo "Building TAR"

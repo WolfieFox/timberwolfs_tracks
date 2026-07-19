@@ -2,8 +2,8 @@
     "grf": {
         "author_id": "TWF",
         "grf_id": 6,
-        "name": "Timberwolf's Tracks 1.3.0",
-        "description": "A 2x zoom track set featuring multiple rail types. Intended for use with Timberwolf's UK Trains.",
+        "name": "Wolfie's Tracks 1.3.0",
+        "description": "A 4x zoom track set featuring multiple rail types. Intended for use with Timberwolf's UK Trains.",
         "min_compat_version": 632,
         "filename": "timberwolfs_tracks.nml",
         "language": "english", 
@@ -14,19 +14,25 @@
             "template":  "templates/static/railtypes.nml"
         },
         {
-          "template":  "templates/static/layouts.nml"
+            "template":  "templates/static/layouts.nml"
         },
         {
-          "template":  "templates/static/layouts_2x.nml"
+            "template":  "templates/static/layouts_1x.nml"
         },
         {
-          "template":  "templates/static/layouts_1x.nml"
+            "template":  "templates/static/layouts_2x.nml"
+        },
+        {
+            "template":  "templates/static/layouts_4x.nml"
         },
         {
             "template":  "templates/static/crossing_layouts.nml"
         },
         {
-            "template":  "templates/static/custom_signal_sprites.nml"
+            "template":  "templates/static/custom_signal_sprites.nml",
+            "nestable_templates": [
+                "templates/nested/signal_gfx.tmpl"
+            ]
         },
         {
             "template":  "templates/static/custom_signals.nml"
@@ -38,7 +44,10 @@
         "globals": {
             "bpp": "8",
             "track_bpp": "32"
-        }
+        },
+        "nestable_templates": [
+            "nested/signal_gfx"
+        ]
     },
     "fixed_strings": {
         "STR_MENU_RAIL": "Railway construction",
